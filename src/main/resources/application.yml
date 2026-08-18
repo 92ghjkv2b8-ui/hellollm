@@ -1,0 +1,5 @@
+spring:
+  ai:
+    dashscope:
+      base-url: http://192.168.100.103:3000/
+      api-key: 8mLPAqZAywA65LmHzjrf4NyuFX2Di3nCXHS47ik2oBJ4uihP
